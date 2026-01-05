@@ -59,17 +59,6 @@ It demonstrates **data preprocessing, feature engineering, model training, evalu
 
 ---
 
-
-## ▶️ Demo Video
-A **demo video is available on LinkedIn**, where I showcase:
-- Jupyter Notebook (`visualization.ipynb`)
-- Training script (`main.py`) with **cross-validation**
-- Flask backend (`app.py`)
-- Frontend (`index.html` + `style.css`)
-- The Flask app running on **localhost**
-
----
-
 ## 🛠️ How to Run  
 1. Clone this repository:  
    ```bash
